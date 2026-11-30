@@ -1,0 +1,8 @@
+{
+  "name": "HM Drama AI Growth Bot",
+  "description": "AI-powered YouTube growth studio, drama story generator, SEO assistant, publishing manager, and analytics workspace for the HM Drama channel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
